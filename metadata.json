@@ -1,0 +1,5 @@
+{
+  "name": "AcousticIsle",
+  "description": "A real-time, indigenous audio engine featuring immersive soundscapes and AI-driven audio processing.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
